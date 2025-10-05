@@ -1,0 +1,182 @@
+:root {
+  --pale-blue: hsl(223, 100%, 88%);
+  --light-red: hsl(354, 100%, 66%);
+  --white: hsl(0, 0%, 98%);
+  --gray: hsl(0, 0%, 59%);
+  --very-dark-blue: hsl(209, 33%, 12%);
+  --blue: hsl(223, 87%, 63%);
+
+  --ff-libre: "Libre Franklin", sans-serif;
+
+  --fw-light: 300;
+  --fw-bold: 600;
+  --fw-heavy: 700;
+}
+
+*, *::after, *::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button, input {
+  font: inherit;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+h1 {
+  line-height: 1.1;
+}
+
+body {
+  line-height: 1.5;
+  font-family: var(--ff-libre);
+  overflow-x: hidden;
+}
+
+.main-layout {
+  min-height: 100dvh;
+  margin-inline: auto;
+  width: min(640px, 100% - 3rem);
+  padding-block: 3rem;
+}
+
+.header {
+  margin-bottom: 2rem;
+}
+
+.logo {
+  margin-inline: auto;
+}
+
+.headline {
+  text-align: center;
+  margin-block-end: 2rem;
+}
+
+.input-area {
+  display: flex;
+  flex-direction: column;
+}
+
+.headline h1 {
+  font-weight: var(--fw-light);
+  margin-bottom: 1rem;
+}
+
+.headline h1 span {
+  font-weight: var(--fw-heavy);
+}
+
+.label-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.label-group button {
+  background-color: var(--blue);
+  color: var(--white);
+  border-radius: 24px;
+  padding: 0.75rem 1.5rem;
+  transition: background-color 350ms ease;
+  box-shadow: 0 0 10px rgba(39, 19, 131, 0.25);
+}
+.label-group button:hover {
+  background-color: var(--pale-blue);
+}
+
+.email-input {
+  width: 100%;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid var(--pale-blue);
+  border-radius: 24px;
+}
+
+.email-input::placeholder {
+  color: var(--pale-blue);
+}
+
+.error-message {
+  color: var(--light-red);
+  text-align: center;
+  margin-block-start: 0.25rem;
+}
+
+.email-input:focus-within, .email-input:focus-visible, .email-input:active, .email-input:hover {
+  border: 1px solid var(--blue);
+  outline: transparent;
+}
+
+.email-input:invalid {
+  border-color: var(--light-red);
+}
+
+.illustration {
+  margin-block: 4rem;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.social-icons a {
+  font-size: 1.25rem;
+  color: var(--blue);
+}
+
+.footer__note {
+  text-align: center;
+}
+
+.snackbar {
+  position: fixed;
+  background-color: rgb(130, 197, 31);
+  color: white;
+  padding: 1rem;
+  top: 0;
+  right: -100%;
+  margin-top: 1rem;
+  margin-right: 1rem;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(16, 129, 92, 0.25);
+  transition: right 450ms ease-in-out;
+}
+.snackbar.active {
+  right: 0;
+}
+
+@media screen and (width >= 768px) {
+  .label-group {
+    flex-direction: row;
+  }
+
+  .input-area {
+    flex: 5;
+  }
+
+  .label-group button {
+    flex: 2;
+    align-self: start;
+  }
+
+  .error-message {
+    text-align: left;
+    margin-inline-start: 2rem;
+  }
+}

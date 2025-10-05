@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Frontend Mentor Ping pong coming soon challenge">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="shortcut icon" href="images/favicon-32x32.png" type="image/x-icon">
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <title>FEM | Ping pong coming soon</title>
+</head>
+
+<body>
+  <main class="main-layout" id="main">
+    <div class="snackbar" id="snackbar" role="status" aria-live="polite" aria-atomic="true">
+      <p>Subscribed successful!!</p>
+    </div>
+
+    <section class="header">
+      <img class="logo" src="images/logo.svg" alt="Ping's logo">
+    </section>
+
+    <form class="subscribe-form" id="subscribe-form">
+      <div class="headline">
+        <h1>We are launching <span>soon!</span></h1>
+        <p>Subscribe to get notified</p>
+      </div>
+
+      <div class="label-group">
+        <div class="input-area">
+          <input placeholder="Your email address..." type="email" name="email" id="email-input" class="email-input">
+          <small role="alert" id="error-message" class="error-message">Please provide a valid email address</small>
+        </div>
+
+        <button type="submit">Notify Me</button>
+      </div>
+    </form>
+
+    <section class="illustration">
+      <img src="images/illustration-dashboard.png" alt="Dashboard illustration">
+    </section>
+
+    <section class="footer">
+      <ul class="social-icons">
+        <li><a aria-label="Facebook" href="#">
+            <i class="fab fa-facebook"></i>
+          </a></li>
+        <li><a aria-label="X formerly Twitter" href="#">
+            <i class="fab fa-twitter"></i>
+          </a></li>
+        <li><a aria-label="Instagram" href="#">
+          <i class="fab fa-instagram"></i>
+        </a></li>
+      </ul>
+      <p class="footer__note">@Copyright. All right reserved</p>
+    </section>
+  </main>
+</body>
+
+</html>
